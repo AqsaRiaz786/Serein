@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'DM Sans', Arial, sans-serif;
+  --font-display: 'Anton', Impact, sans-serif;
+  --color-ink: #241713;
+  --color-cream: #f7efe4;
+  --color-accent: #c99560;
+  --color-rust: #9b5837;
+}
+
+@layer base {
+  * { @apply box-border; }
+  html { @apply w-full scroll-smooth; }
+  body { @apply m-0 w-full overflow-x-hidden bg-ink text-cream font-sans; }
+  #root { @apply w-full overflow-x-hidden; }
+  a, button { font: inherit; color: inherit; }
+  button { @apply cursor-pointer; }
+  img { @apply block w-full; }
+}
